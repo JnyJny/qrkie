@@ -36,7 +36,7 @@ Source = "https://github.com/JnyJny/qrkie"
 qrkie = "qrkie.__main__:cli"
 
 [build-system]
-requires = ["uv_build>=0.7.19,<0.8"]
+requires = ["uv_build>=0.7.19,<0.10"]
 build-backend = "uv_build"
 
 [dependency-groups]
